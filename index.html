@@ -3,58 +3,241 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Brian McGrath — Site Archive</title>
+  <title>Transform Digital — Site Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
   <style>
     * { box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 720px;
-      margin: 3rem auto;
-      padding: 0 1.25rem;
-      color: #111827;
-      background: #f9fafb;
-      line-height: 1.6;
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: #303030;
+      color: #ffffff;
+      font-family: 'Karla', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      display: flex;
+      flex-direction: column;
     }
-    h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
-    p.sub { color: #6b7280; margin-top: 0; margin-bottom: 2rem; }
-    h2 { font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.05em; color: #4b5563; margin-top: 2rem; margin-bottom: 0.75rem; }
-    ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
-    li a {
-      display: block;
-      padding: 0.75rem 1rem;
-      background: #fff;
-      border: 1px solid #e5e7eb;
-      border-radius: 8px;
+    a {
+      color: #ffffff;
       text-decoration: none;
-      color: #111827;
-      font-weight: 500;
-      transition: border-color 0.15s, box-shadow 0.15s;
+      transition: color 0.15s ease, border-color 0.15s ease;
     }
-    li a:hover { border-color: #2563eb; box-shadow: 0 1px 4px rgba(37,99,235,0.12); color: #2563eb; }
-    li a span { display: block; font-size: 0.85rem; font-weight: 400; color: #6b7280; }
+    a:hover, a:focus {
+      color: #fffd8b;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header.site-header {
+      padding: 40px 0 32px;
+      border-bottom: 1px solid #404040;
+    }
+    .site-header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .custom-logo {
+      display: block;
+      max-width: 300px;
+      width: 100%;
+      height: auto;
+    }
+    .site-tagline {
+      color: #a0a0a0;
+      font-size: 14px;
+      margin: 8px 0 0;
+    }
+    main {
+      flex: 1 0 auto;
+      padding: 48px 0 64px;
+    }
+    h1.entry-title {
+      color: #fffd8b;
+      font-size: 2.1rem;
+      font-weight: 700;
+      margin: 0 0 8px;
+      letter-spacing: -0.01em;
+    }
+    p.intro {
+      color: #a0a0a0;
+      margin: 0 0 40px;
+      max-width: 640px;
+    }
+    h2.section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #a0a0a0;
+      margin: 40px 0 18px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #404040;
+    }
+    h2.section-title:first-of-type {
+      margin-top: 0;
+    }
+    .portfolio-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .portfolio-grid li a {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      padding: 22px 24px;
+      background: #262626;
+      border: 1px solid #3d3d3d;
+      border-radius: 3px;
+    }
+    .portfolio-grid li a:hover,
+    .portfolio-grid li a:focus {
+      border-color: #fffd8b;
+      background: #222222;
+      color: #ffffff;
+    }
+    .portfolio-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #ffffff;
+      display: inline-block;
+      margin-bottom: 6px;
+    }
+    .portfolio-grid li a:hover .portfolio-title {
+      color: #fffd8b;
+      box-shadow: 0 2px 0 0 #fffd8b;
+    }
+    .portfolio-path {
+      font-size: 13px;
+      color: #a0a0a0;
+    }
+    footer.site-footer {
+      border-top: 1px solid #404040;
+      padding: 28px 0;
+      font-size: 13px;
+      color: #a0a0a0;
+      margin-top: auto;
+    }
+    .site-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      align-items: center;
+    }
   </style>
 </head>
 <body>
-  <h1>Brian McGrath — Site Archive</h1>
-  <p class="sub">Static builds of archived client and personal web projects.</p>
+  <header class="site-header" role="banner">
+    <div class="wrap site-header-inner">
+      <div>
+        <a href="./" rel="home">
+          <img src="transform-digital-identity.png" alt="Transform Digital" class="custom-logo" width="400" height="100" />
+        </a>
+        <p class="site-tagline">Web Design and Application Development &middot; Tipperary</p>
+      </div>
+    </div>
+  </header>
 
-  <h2>Client Projects</h2>
-  <ul>
-    <li><a href="bcs-ltd-uk/">BCS Ltd UK<span>/bcs-ltd-uk/</span></a></li>
-    <li><a href="abbey-golf-classic/">Abbey School Golf Classic<span>/abbey-golf-classic/</span></a></li>
-    <li><a href="galbally-united/">Galbally United<span>/galbally-united/</span></a></li>
-    <li><a href="100k-in-a-day/">100k in a Day<span>/100k-in-a-day/</span></a></li>
-    <li><a href="aherlow-ladies/">Aherlow Ladies Football<span>/aherlow-ladies/</span></a></li>
-    <li><a href="newinn-bns/">New Inn BNS<span>/newinn-bns/</span></a></li>
-    <li><a href="oconnorpyne-fe/">O'Connor Pyne<span>/oconnorpyne-fe/</span></a></li>
-  </ul>
+  <main>
+    <div class="wrap">
+      <h1 class="entry-title">Site Archive</h1>
+      <p class="intro">Static builds of archived client and personal web projects by Brian McGrath.</p>
 
-  <h2>Personal</h2>
-  <ul>
-    <li><a href="personal/coding-koalas/">Coding Koalas (Uncle Ken)<span>/personal/coding-koalas/</span></a></li>
-    <li><a href="personal/custom-video-player/">Custom Video Player<span>/personal/custom-video-player/</span></a></li>
-    <li><a href="personal/iarla-homework-time/">Iarla Homework Time<span>/personal/iarla-homework-time/</span></a></li>
-    <li><a href="personal/verena-portfolio/">Verena Portfolio<span>/personal/verena-portfolio/</span></a></li>
-  </ul>
+      <h2 class="section-title">Client Projects</h2>
+      <ul class="portfolio-grid">
+        <li>
+          <a href="bcs-ltd-uk/">
+            <div><span class="portfolio-title">BCS Ltd UK</span></div>
+            <span class="portfolio-path">/bcs-ltd-uk/</span>
+          </a>
+        </li>
+        <li>
+          <a href="abbey-golf-classic/">
+            <div><span class="portfolio-title">Abbey School Golf Classic</span></div>
+            <span class="portfolio-path">/abbey-golf-classic/</span>
+          </a>
+        </li>
+        <li>
+          <a href="galbally-united/">
+            <div><span class="portfolio-title">Galbally United</span></div>
+            <span class="portfolio-path">/galbally-united/</span>
+          </a>
+        </li>
+        <li>
+          <a href="100k-in-a-day/">
+            <div><span class="portfolio-title">100k in a Day</span></div>
+            <span class="portfolio-path">/100k-in-a-day/</span>
+          </a>
+        </li>
+        <li>
+          <a href="aherlow-ladies/">
+            <div><span class="portfolio-title">Aherlow Ladies Football</span></div>
+            <span class="portfolio-path">/aherlow-ladies/</span>
+          </a>
+        </li>
+        <li>
+          <a href="newinn-bns/">
+            <div><span class="portfolio-title">New Inn BNS</span></div>
+            <span class="portfolio-path">/newinn-bns/</span>
+          </a>
+        </li>
+        <li>
+          <a href="oconnorpyne-fe/">
+            <div><span class="portfolio-title">O'Connor Pyne</span></div>
+            <span class="portfolio-path">/oconnorpyne-fe/</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="section-title">Personal</h2>
+      <ul class="portfolio-grid">
+        <li>
+          <a href="personal/coding-koalas/">
+            <div><span class="portfolio-title">Coding Koalas (Uncle Ken)</span></div>
+            <span class="portfolio-path">/personal/coding-koalas/</span>
+          </a>
+        </li>
+        <li>
+          <a href="personal/custom-video-player/">
+            <div><span class="portfolio-title">Custom Video Player</span></div>
+            <span class="portfolio-path">/personal/custom-video-player/</span>
+          </a>
+        </li>
+        <li>
+          <a href="personal/iarla-homework-time/">
+            <div><span class="portfolio-title">Iarla Homework Time</span></div>
+            <span class="portfolio-path">/personal/iarla-homework-time/</span>
+          </a>
+        </li>
+        <li>
+          <a href="personal/verena-portfolio/">
+            <div><span class="portfolio-title">Verena Portfolio</span></div>
+            <span class="portfolio-path">/personal/verena-portfolio/</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap site-info">
+      <span>&copy; Transform Digital &middot; Archive</span>
+      <span>Brian McGrath</span>
+    </div>
+  </footer>
 </body>
 </html>
