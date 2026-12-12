@@ -4,6 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Transform Digital — Site Archive</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
@@ -24,7 +26,7 @@
     a {
       color: #ffffff;
       text-decoration: none;
-      transition: color 0.15s ease, border-color 0.15s ease;
+      transition: color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
     }
     a:hover, a:focus {
       color: #fffd8b;
@@ -79,7 +81,7 @@
       text-transform: uppercase;
       letter-spacing: 0.1em;
       color: #a0a0a0;
-      margin: 40px 0 18px;
+      margin: 48px 0 20px;
       padding-bottom: 8px;
       border-bottom: 1px solid #404040;
     }
@@ -91,18 +93,17 @@
       margin: 0;
       padding: 0;
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 24px;
     }
     .portfolio-grid li a {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
       height: 100%;
-      padding: 22px 24px;
       background: #262626;
       border: 1px solid #3d3d3d;
       border-radius: 3px;
+      overflow: hidden;
     }
     .portfolio-grid li a:hover,
     .portfolio-grid li a:focus {
@@ -110,12 +111,36 @@
       background: #222222;
       color: #ffffff;
     }
+    .portfolio-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background: #1c1c1c;
+      overflow: hidden;
+      border-bottom: 1px solid #383838;
+    }
+    .portfolio-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .portfolio-grid li a:hover .portfolio-thumb img {
+      transform: scale(1.03);
+    }
+    .portfolio-body {
+      padding: 16px 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
     .portfolio-title {
-      font-size: 1.15rem;
+      font-size: 1.1rem;
       font-weight: 700;
       color: #ffffff;
       display: inline-block;
-      margin-bottom: 6px;
+      align-self: flex-start;
     }
     .portfolio-grid li a:hover .portfolio-title {
       color: #fffd8b;
@@ -161,44 +186,65 @@
       <ul class="portfolio-grid">
         <li>
           <a href="bcs-ltd-uk/">
-            <div><span class="portfolio-title">BCS Ltd UK</span></div>
-            <span class="portfolio-path">/bcs-ltd-uk/</span>
+            <div class="portfolio-thumb"><img src="thumbs/bcs-ltd-uk.jpg" alt="BCS Ltd UK" width="640" height="400" loading="lazy" /></div>
+            <div class="portfolio-body">
+              <span class="portfolio-title">BCS Ltd UK</span>
+              <span class="portfolio-path">/bcs-ltd-uk/</span>
+            </div>
           </a>
         </li>
         <li>
           <a href="abbey-golf-classic/">
-            <div><span class="portfolio-title">Abbey School Golf Classic</span></div>
-            <span class="portfolio-path">/abbey-golf-classic/</span>
+            <div class="portfolio-thumb"><img src="thumbs/abbey-golf-classic.jpg" alt="Abbey School Golf Classic" width="640" height="400" loading="lazy" /></div>
+            <div class="portfolio-body">
+              <span class="portfolio-title">Abbey School Golf Classic</span>
+              <span class="portfolio-path">/abbey-golf-classic/</span>
+            </div>
           </a>
         </li>
         <li>
           <a href="galbally-united/">
-            <div><span class="portfolio-title">Galbally United</span></div>
-            <span class="portfolio-path">/galbally-united/</span>
+            <div class="portfolio-thumb"><img src="thumbs/galbally-united.jpg" alt="Galbally United" width="640" height="400" loading="lazy" /></div>
+            <div class="portfolio-body">
+              <span class="portfolio-title">Galbally United</span>
+              <span class="portfolio-path">/galbally-united/</span>
+            </div>
           </a>
         </li>
         <li>
           <a href="100k-in-a-day/">
-            <div><span class="portfolio-title">100k in a Day</span></div>
-            <span class="portfolio-path">/100k-in-a-day/</span>
+            <div class="portfolio-thumb"><img src="thumbs/100k-in-a-day.jpg" alt="100k in a Day" width="640" height="400" loading="lazy" /></div>
+            <div class="portfolio-body">
+              <span class="portfolio-title">100k in a Day</span>
+              <span class="portfolio-path">/100k-in-a-day/</span>
+            </div>
           </a>
         </li>
         <li>
           <a href="aherlow-ladies/">
-            <div><span class="portfolio-title">Aherlow Ladies Football</span></div>
-            <span class="portfolio-path">/aherlow-ladies/</span>
+            <div class="portfolio-thumb"><img src="thumbs/aherlow-ladies.jpg" alt="Aherlow Ladies Football" width="640" height="400" loading="lazy" /></div>
+            <div class="portfolio-body">
+              <span class="portfolio-title">Aherlow Ladies Football</span>
+              <span class="portfolio-path">/aherlow-ladies/</span>
+            </div>
           </a>
         </li>
         <li>
           <a href="newinn-bns/">
-            <div><span class="portfolio-title">New Inn BNS</span></div>
-            <span class="portfolio-path">/newinn-bns/</span>
+            <div class="portfolio-thumb"><img src="thumbs/newinn-bns.jpg" alt="New Inn BNS" width="640" height="400" loading="lazy" /></div>
+            <div class="portfolio-body">
+              <span class="portfolio-title">New Inn BNS</span>
+              <span class="portfolio-path">/newinn-bns/</span>
+            </div>
           </a>
         </li>
         <li>
           <a href="oconnorpyne-fe/">
-            <div><span class="portfolio-title">O'Connor Pyne</span></div>
-            <span class="portfolio-path">/oconnorpyne-fe/</span>
+            <div class="portfolio-thumb"><img src="thumbs/oconnorpyne-fe.jpg" alt="O'Connor Pyne" width="640" height="400" loading="lazy" /></div>
+            <div class="portfolio-body">
+              <span class="portfolio-title">O'Connor Pyne</span>
+              <span class="portfolio-path">/oconnorpyne-fe/</span>
+            </div>
           </a>
         </li>
       </ul>
@@ -207,26 +253,38 @@
       <ul class="portfolio-grid">
         <li>
           <a href="personal/coding-koalas/">
-            <div><span class="portfolio-title">Coding Koalas (Uncle Ken)</span></div>
-            <span class="portfolio-path">/personal/coding-koalas/</span>
+            <div class="portfolio-thumb"><img src="thumbs/coding-koalas.jpg" alt="Coding Koalas (Uncle Ken)" width="640" height="400" loading="lazy" /></div>
+            <div class="portfolio-body">
+              <span class="portfolio-title">Coding Koalas (Uncle Ken)</span>
+              <span class="portfolio-path">/personal/coding-koalas/</span>
+            </div>
           </a>
         </li>
         <li>
           <a href="personal/custom-video-player/">
-            <div><span class="portfolio-title">Custom Video Player</span></div>
-            <span class="portfolio-path">/personal/custom-video-player/</span>
+            <div class="portfolio-thumb"><img src="thumbs/custom-video-player.jpg" alt="Custom Video Player" width="640" height="400" loading="lazy" /></div>
+            <div class="portfolio-body">
+              <span class="portfolio-title">Custom Video Player</span>
+              <span class="portfolio-path">/personal/custom-video-player/</span>
+            </div>
           </a>
         </li>
         <li>
           <a href="personal/iarla-homework-time/">
-            <div><span class="portfolio-title">Iarla Homework Time</span></div>
-            <span class="portfolio-path">/personal/iarla-homework-time/</span>
+            <div class="portfolio-thumb"><img src="thumbs/iarla-homework-time.jpg" alt="Iarla Homework Time" width="640" height="400" loading="lazy" /></div>
+            <div class="portfolio-body">
+              <span class="portfolio-title">Iarla Homework Time</span>
+              <span class="portfolio-path">/personal/iarla-homework-time/</span>
+            </div>
           </a>
         </li>
         <li>
           <a href="personal/verena-portfolio/">
-            <div><span class="portfolio-title">Verena Portfolio</span></div>
-            <span class="portfolio-path">/personal/verena-portfolio/</span>
+            <div class="portfolio-thumb"><img src="thumbs/verena-portfolio.jpg" alt="Verena Portfolio" width="640" height="400" loading="lazy" /></div>
+            <div class="portfolio-body">
+              <span class="portfolio-title">Verena Portfolio</span>
+              <span class="portfolio-path">/personal/verena-portfolio/</span>
+            </div>
           </a>
         </li>
       </ul>
