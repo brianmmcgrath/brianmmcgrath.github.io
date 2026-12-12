@@ -1,0 +1,26 @@
+{
+   "destination_addresses" : [ "Monaclinoe, Limerick, Co. Limerick, V94 TX00, Ireland" ],
+   "origin_addresses" : [ "Mackanagh Lower, Co. Tipperary, E34 F958, Ireland" ],
+   "rows" : [
+      {
+         "elements" : [
+            {
+               "distance" : {
+                  "text" : "27.8 mi",
+                  "value" : 44694
+               },
+               "duration" : {
+                  "text" : "44 mins",
+                  "value" : 2613
+               },
+               "duration_in_traffic" : {
+                  "text" : "44 mins",
+                  "value" : 2649
+               },
+               "status" : "OK"
+            }
+         ]
+      }
+   ],
+   "status" : "OK"
+}
