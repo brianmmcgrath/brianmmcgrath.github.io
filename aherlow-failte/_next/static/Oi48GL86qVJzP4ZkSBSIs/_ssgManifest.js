@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F","\u002Faccommodation","\u002Factivities","\u002Fheritage-trail","\u002Fmoonlight-walk","\u002Fpayment-successful","\u002Fpilgrim-walk","\u002Fposts\u002F[slug]","\u002Fthe-glen","\u002Fthe-glen-reset","\u002Fwalking","\u002Fwalking-festival"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
