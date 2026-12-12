@@ -1,0 +1,1 @@
+self.__BUILD_MANIFEST={__rewrites:{afterFiles:[],beforeFiles:[],fallback:[]},"/_error":["static/chunks/pages/_error-91a5938854a6f402.js"],"/payment-successful":["static/css/d8890dc402af128d.css","static/chunks/pages/payment-successful-1832459109c25ab3.js"],sortedPages:["/_app","/_error","/payment-successful"]},self.__BUILD_MANIFEST_CB&&self.__BUILD_MANIFEST_CB();
